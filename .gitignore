@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.env
+.venv/
+node_modules/
+dist/
+.pytest_cache/
+.coverage
+alembic/versions/__pycache__/
